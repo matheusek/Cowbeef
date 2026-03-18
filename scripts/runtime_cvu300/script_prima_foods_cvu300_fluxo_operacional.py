@@ -2,8 +2,9 @@
 Runtime operacional da CVU300 para a Prima Foods.
 
 Fluxo esperado por frame:
-- receber a imagem da camera
+- receber a imagem da camera dentro do loop
 - executar a analise de visao
+- preparar a imagem desenhada para stream
 - salvar imagem original e audit quando houver resultado final
 - registrar uma linha no CSV diario
 - enviar as duas imagens por FTP na ordem original -> audit
@@ -255,6 +256,7 @@ def analisar_frame(img, frameid, timestamp):
 
     Deve retornar `None` enquanto nao houver resultado final.
     Quando houver resultado final, retornar um dicionario com pelo menos:
+    - frame_stream
     - frame_original
     - frame_audit
     - orientacao_int
@@ -267,7 +269,29 @@ def analisar_frame(img, frameid, timestamp):
     - roi_1_direita_int .. roi_4_direita_int
     - salvar_saida = True
     """
-    return None
+    return {
+        "frame_stream": img,
+        "frame_original": img,
+        "frame_audit": img,
+        "orientacao_int": 3,
+        "classe_int": 8,
+        "gordura_total_int": 0,
+        "gordura_esquerda_int": 0,
+        "gordura_direita_int": 0,
+        "roi_1_int": 0,
+        "roi_2_int": 0,
+        "roi_3_int": 0,
+        "roi_4_int": 0,
+        "roi_1_esquerda_int": 0,
+        "roi_2_esquerda_int": 0,
+        "roi_3_esquerda_int": 0,
+        "roi_4_esquerda_int": 0,
+        "roi_1_direita_int": 0,
+        "roi_2_direita_int": 0,
+        "roi_3_direita_int": 0,
+        "roi_4_direita_int": 0,
+        "salvar_saida": False,
+    }
 
 
 garantir_variaveis_base()
@@ -276,33 +300,41 @@ pasta_imagens, pasta_csv = garantir_pastas_saida()
 input_stream = ImageInputStream()
 output_stream = ImageOutputStream()
 
-img, frameid, timestamp = input_stream()
-last_timestamp = timestamp
+last_timestamp = None
 read_automation = SysHandler.get("_ta_read_update")
 
-SysHandler.set("_ta_update", True)
-
 while True:
-    atualizar_metricas_loop(timestamp, last_timestamp)
+    img, frameid, timestamp = input_stream()
+    SysHandler.set("_ta_update", True)
+
+    if last_timestamp is None:
+        VarHandler.set("loop_time_ms", 0)
+        VarHandler.set("fps", 0.0)
+    else:
+        atualizar_metricas_loop(timestamp, last_timestamp)
+
     user_current_tab = VarHandler.get("_sys_current_tab")
     read_automation = sincronizar_update_automacao(read_automation)
 
     resultado = analisar_frame(img, frameid, timestamp)
+    frame_stream = img
+
     if resultado and resultado.get("salvar_saida"):
         processar_saida_final(resultado, pasta_imagens, pasta_csv)
+    if resultado and resultado.get("frame_stream") is not None:
+        frame_stream = resultado["frame_stream"]
 
     global_tabs.stream_routine(
         output_stream,
         user_current_tab,
         set(),
         set(),
-        img,
-        img,
-        img,
+        frame_stream,
+        frame_stream,
+        frame_stream,
         None,
         frameid,
         timestamp,
     )
 
     last_timestamp = timestamp
-    img, frameid, timestamp = input_stream()
