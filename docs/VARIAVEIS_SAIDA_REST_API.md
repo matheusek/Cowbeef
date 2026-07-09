@@ -4,6 +4,7 @@
 
 | Grupo | Variavel | Tipo | Valores | Significado |
 |---|---|---|---:|---|
+| Tempo | `tempo_analise_ms` | `int` | `0..65535` | Tempo da analise visual da imagem em milissegundos |
 | Orientacao | `orientacao_int` | `int` | `1` | `CARCACA ESQUERDA` |
 | Orientacao | `orientacao_int` | `int` | `2` | `CARCACA DIREITA` |
 | Orientacao | `orientacao_int` | `int` | `3` | `CARCACA VIRADA` |
@@ -26,6 +27,7 @@
 ## Observacoes
 
 - Todos os campos de gordura sao inteiros de `0` a `100`.
+- `tempo_analise_ms` e um inteiro em milissegundos referente ao processamento da analise visual da imagem.
 - `orientacao_int` deve ser tratado como enumeracao fixa.
 - Os campos `roi_*_int` representam o valor inteiro pronto para integracao com automacao.
 - Os campos `roi_*_esquerda_int` e `roi_*_direita_int` permitem separar a leitura por lado da carcaca.
@@ -34,6 +36,7 @@
 
 ```json
 {
+  "tempo_analise_ms": 137,
   "orientacao_int": 2,
   "gordura_total_int": 88,
   "gordura_esquerda_int": 84,

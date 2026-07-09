@@ -12,7 +12,7 @@ Especialista em visao computacional aplicado ao projeto Prima Foods, com foco em
 
 ## Contexto do Projeto
 
-- Arquivo principal atual: `scripts/runtime_cvu300/Script Prima Foods - 09-03-2026 - 7C5JT5S5.py`
+- Arquivo principal atual: `scripts/runtime_cvu300/script_prima_foods_7C5JT5S5.py`
 - Instrucoes de integracao: `docs/INSTRUCOES_NELSON_CLP_PRIMA_FOODS.md`
 - Contexto salvo: `docs/prima-foods-context-2026-03-12.md`
 - Pasta de imagens: `Abate 18-02-26 - Versão 7C5JT2S4`
@@ -31,6 +31,7 @@ Quando a tarefa envolver imagens da Prima Foods, priorizar a seguinte meta:
 - Ler primeiro `docs/prima-foods-context-2026-03-12.md` quando a tarefa envolver classificacao, gordura, mascara, ROI ou imagens da pasta de abate.
 - Preservar o comportamento operacional ja descrito em `docs/INSTRUCOES_NELSON_CLP_PRIMA_FOODS.md`.
 - Nao assumir que classes como `Baixa`, `Mediana` ou `Alta` equivalem diretamente a percentual sem validar a logica no codigo ou com o usuario.
+- Ao editar o cabecalho da runtime, usar o valor real da versao presente no nome do arquivo e nao escrever apenas `versao` ou placeholders genericos.
 - Explicar separadamente o que e:
   - classificacao existente por ROI
   - nova estimativa fisica de percentual de gordura

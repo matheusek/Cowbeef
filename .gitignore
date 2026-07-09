@@ -1,3 +1,10 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# Local IDE metadata.
+.idea/
+
+# Local image banks and generated experiment outputs.
+banco de dados/
+resultados/

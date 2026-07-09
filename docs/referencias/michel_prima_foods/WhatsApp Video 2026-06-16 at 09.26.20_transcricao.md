@@ -1,0 +1,104 @@
+# Transcricao - Michel Prima Foods
+
+Arquivo: `WhatsApp Video 2026-06-16 at 09.26.20.mp4`
+Audio: `WhatsApp Video 2026-06-16 at 09.26.20.wav`
+
+- [0000.00-0002.00] Fala, Mateus, tudo bem?
+- [0002.00-0010.00] Deixa eu te passar aqui o que eu utilizo para fazer na classicação.
+- [0010.00-0014.00] Eu separei aqui algumas fotos aqui, uma classicação de cada,
+- [0014.00-0020.00] só para conseguir te explicar bem resumido e detalhado.
+- [0020.00-0023.00] Então, essa aqui é uma carcaça ausente,
+- [0023.00-0028.00] então pode ver que ela não tem nenhuma cobertura de gordura,
+- [0028.00-0032.00] aparentemente a musculatura dela é visível,
+- [0032.00-0037.00] então você consegue identificar visivamente a musculatura,
+- [0037.00-0042.00] mas acho que o que você precisa saber é que eu utilizo para fazer essa classicação,
+- [0042.00-0044.00] para ter essa tomada de decisão.
+- [0044.00-0050.00] Então, nessa categoria aqui, eu utilizo o espelhamento da carcaça.
+- [0050.00-0053.00] Então, se eu ver de que ela não tem nenhum volume,
+- [0053.00-0057.00] justamente nenhum volume de cobertura de gordura,
+- [0057.00-0060.00] então eu classifico ela como uma carcaça ausente.
+- [0060.00-0064.00] Então, deixa eu seguir para a próxima aqui,
+- [0064.00-0067.00] que a gente vai desdobrar no melhor cada classificação,
+- [0067.00-0070.00] porque uma é complemento da aula.
+- [0070.00-0073.00] Então, aqui temos uma carcaça escassa,
+- [0073.00-0079.00] então, pode ver que ela já tem uma cobertura de gordura
+- [0079.00-0083.00] aqui nessa região, então, aqui essa região que é a picanha,
+- [0083.00-0088.00] aqui na região da frauda, ela já começa a ter uma volume
+- [0088.00-0094.00] bem pequeno de gordura e começando aqui na parte do contrafilé.
+- [0094.00-0099.00] Então, o que eu uso para diferenciar a carcaça ausente da escassa,
+- [0099.00-0103.00] ausente não tem nada, é uma carcaça espelhada,
+- [0103.00-0106.00] musculatura é aparente,
+- [0106.00-0110.00] e a escassa ela já tem um volume,
+- [0110.00-0113.00] seja onde for, para classificar uma carcaça como escassa,
+- [0113.00-0115.00] ou ela pode ter uma cobertura aqui,
+- [0115.00-0118.00] ou uma aqui, ou uma aqui, entendeu?
+- [0118.00-0122.00] Então, tendo um volume de gordura na carcaça,
+- [0122.00-0124.00] para mim ela já não é ausente,
+- [0124.00-0126.00] então, ela já entra na classificação de escassa.
+- [0126.00-0129.00] Se ela tiver, se somente essa gordura aqui,
+- [0129.00-0131.00] para mim ela já seria escassa,
+- [0131.00-0134.00] se ela tiver somente essa já seria escassa,
+- [0134.00-0136.00] ou somente essa já seria escassa,
+- [0136.00-0139.00] então essa é a carcaça escassa.
+- [0139.00-0141.00] Então, eu vou te mostrar aqui agora,
+- [0141.00-0144.00] o que diferencia ela da próxima classicação.
+- [0144.00-0147.00] Então, a próxima classicação é a escassa mais,
+- [0147.00-0152.00] aí a gente já começa a trabalhar com um volume maior de gordura,
+- [0152.00-0154.00] nas regiões mais importantes,
+- [0154.00-0158.00] então, pode ver aqui a padronização aqui da picanha,
+- [0158.00-0160.00] ela já está quase completa,
+- [0160.00-0165.00] então, para mim, já tem um volume bom de gordura,
+- [0165.00-0168.00] então, a frauda já tem um volume bom de gordura,
+- [0168.00-0172.00] e o contrafilé está começando a ter um volume de gordura.
+- [0172.00-0174.00] Então, para mim clasificar a escassa mais,
+- [0174.00-0177.00] eu preciso, pelo menos, estar preenchido,
+- [0177.00-0182.00] parte da picanha, parte da frauda e parte do contrafilé.
+- [0182.00-0185.00] Então, essa região aqui, circular.
+- [0185.00-0188.00] Então, é o que diferencia ela da escassa.
+- [0188.00-0190.00] A escassa não estava totalmente preenchida,
+- [0190.00-0193.00] tinha várias falhas ainda, estava bem pouquinho volume.
+- [0193.00-0197.00] Então, a escassa mais, ela tendo um volume maior de gordura aqui,
+- [0197.00-0202.00] nessa região, eu já consigo clasificar ela como escassa mais.
+- [0202.00-0205.00] Então, vamos para a próxima classicação aqui.
+- [0205.00-0208.00] A próxima classicação é a mediana,
+- [0208.00-0213.00] então, ela já tem um volume bem diferente das outras carcaças,
+- [0213.00-0216.00] pode ver que ela já está preenchida, totalmente,
+- [0216.00-0220.00] a picanha, frauda, contrafilé, já está preenchido,
+- [0220.00-0223.00] já está começando a descer aqui para a paleta.
+- [0223.00-0226.00] Tem um volume de gordura aqui na paleta, certo?
+- [0226.00-0230.00] E começando a subir aqui uma camada de gordura no coxão.
+- [0230.00-0234.00] Então, o que diferencia ela da escassa mais,
+- [0234.00-0239.00] é que ela tem mais lugares compostos por gordura.
+- [0239.00-0242.00] E pode ver que eles são bem mais preenchidos.
+- [0242.00-0247.00] Então, essa é a classificação que eu utilizo para tomá-la de decisão.
+- [0247.00-0251.00] Então, essa é a classicação mediana, certo?
+- [0251.00-0254.00] Então, as duas próximas classificações,
+- [0254.00-0256.00] que a uniforme é excessiva,
+- [0256.00-0259.00] elas não têm muita diferenciação uma da outra,
+- [0259.00-0262.00] o que diferencia a uniforme da excessiva,
+- [0262.00-0264.00] é somente um volume de gordura,
+- [0264.00-0267.00] mas a presença de gordura tem que ser a mesma.
+- [0267.00-0271.00] Então, ela tem a presença boa de gordura aqui na parte da paleta,
+- [0271.00-0273.00] contra a filé.
+- [0273.00-0275.00] Já tem um volume bom também,
+- [0275.00-0279.00] picanha frauda, já está preenchido aqui na parte da paleta.
+- [0279.00-0281.00] Você pode ver que já tem uma camada de gordura,
+- [0281.00-0284.00] peito, já tem um volume de gordura também
+- [0284.00-0287.00] e subindo aqui para o coxão, certo?
+- [0287.00-0291.00] Então, você pode ver que ela já tem 90% dos cortes.
+- [0291.00-0294.00] Ela já tem uma volume de gordura
+- [0294.00-0298.00] e o que diferencia ela da excessiva,
+- [0298.00-0300.00] que, no caso é essa carcaça,
+- [0300.00-0302.00] é somente o volume.
+- [0302.00-0308.00] Pode ver que ela tem as mesmas características de presença da uniforme,
+- [0308.00-0311.00] porém, ela tem um volume maior de gordura.
+- [0311.00-0318.00] Entendidavelmente visível o volume de gordura da uniforme para excessiva,
+- [0318.00-0324.00] pode ver que a excessiva tem meio que algumas deformidades aqui de gordura,
+- [0324.00-0327.00] pode ver que estão os buracos aqui aparentemente,
+- [0327.00-0330.00] mas isso aqui é causado pelo excesso de gordura.
+- [0330.00-0333.00] Então, se você levar, pelo menos nessa clascação,
+- [0333.00-0339.00] que se você levar aí a identificar esse volume com essas deformidades
+- [0339.00-0342.00] que causam excesso,
+- [0342.00-0347.00] vai ser uma certividade bem boa para tomar a decisão dela.
+- [0347.00-0351.00] Então, são essas as diferenciações que eu utilizo
+- [0351.00-0354.00] para que elas ficam cada uma das carcaças, certo?

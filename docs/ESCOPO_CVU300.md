@@ -37,13 +37,13 @@ Pasta local:
 
 Padrao de nome:
 
-- original: `YYYY-MM-DD-HH-MM-SS-CEouCDouCV-Classe.png`
-- audit: `YYYY-MM-DD-HH-MM-SS-CEouCDouCV-Classe-AUDIT.png`
+- original: `YYYY-MM-DD-HH-MM-SS-CEouCDouCV.png`
+- audit: `YYYY-MM-DD-HH-MM-SS-CEouCDouCV-AUDIT.png`
 
 Exemplos:
 
-- `2026-03-17-16-31-22-CE-Escassa.png`
-- `2026-03-17-16-31-22-CE-Escassa-AUDIT.png`
+- `2026-03-17-16-31-22-CE.png`
+- `2026-03-17-16-31-22-CE-AUDIT.png`
 
 ### 2. CSV diario
 
@@ -69,7 +69,7 @@ Regra de gravacao:
 ## Colunas do CSV
 
 ```csv
-timestamp,nome_original,nome_audit,orientacao_int,orientacao_str,classe_int,classe_str,gordura_total_int,gordura_esquerda_int,gordura_direita_int,roi_1_int,roi_2_int,roi_3_int,roi_4_int,roi_1_esquerda_int,roi_2_esquerda_int,roi_3_esquerda_int,roi_4_esquerda_int,roi_1_direita_int,roi_2_direita_int,roi_3_direita_int,roi_4_direita_int
+timestamp,nome_original,nome_audit,tempo_analise_ms,orientacao_int,orientacao_str,gordura_total_int,gordura_esquerda_int,gordura_direita_int,roi_1_int,roi_2_int,roi_3_int,roi_4_int,roi_1_esquerda_int,roi_2_esquerda_int,roi_3_esquerda_int,roi_4_esquerda_int,roi_1_direita_int,roi_2_direita_int,roi_3_direita_int,roi_4_direita_int
 ```
 
 ## Significado das Colunas
@@ -77,10 +77,9 @@ timestamp,nome_original,nome_audit,orientacao_int,orientacao_str,classe_int,clas
 - `timestamp`: data e hora completa da inspecao
 - `nome_original`: nome do arquivo da imagem original
 - `nome_audit`: nome do arquivo da imagem audit
+- `tempo_analise_ms`: tempo da analise visual da imagem em milissegundos
 - `orientacao_int`: orientacao numerica da carcaca
 - `orientacao_str`: orientacao textual da carcaca
-- `classe_int`: classe final numerica
-- `classe_str`: classe final textual
 - `gordura_total_int`: percentual total de gordura
 - `gordura_esquerda_int`: percentual de gordura no lado esquerdo do stream
 - `gordura_direita_int`: percentual de gordura no lado direito do stream
@@ -93,17 +92,6 @@ timestamp,nome_original,nome_audit,orientacao_int,orientacao_str,classe_int,clas
 - `1 = CE`
 - `2 = CD`
 - `3 = CV`
-
-## Convencoes de Classe
-
-- `1 = Ausente`
-- `2 = Escassa`
-- `3 = Escassa-Mais`
-- `4 = Mediana`
-- `5 = Uniforme`
-- `6 = Excessiva`
-- `7 = Nao-Identificada`
-- `8 = Sem-Classificacao`
 
 ## Regra dos Dados por Lado
 

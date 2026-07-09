@@ -1,0 +1,46 @@
+VARIAVEIS MODBUS - PRIMA FOODS
+
+VARIAVEIS DE ENTRADA
+
+Tipo | Variavel | Faixa / Valores | Descricao
+Entrada int | habilita_save_img_orig_int | 0 ou 1 | Habilita salvamento da imagem ORIGINAL na CVU
+Entrada int | habilita_save_img_audit_int | 0 ou 1 | Habilita salvamento da imagem AUDIT na CVU
+Entrada int | habilita_save_log_csv_int | 0 ou 1 | Habilita salvamento do log CSV na CVU
+Entrada int | habilita_send_ftp_int | 0 ou 1 | Habilita envio por FTP do que estiver disponivel ou habilitado
+
+VARIAVEIS DE SAIDA
+
+Tipo | Variavel | Faixa / Valores | Descricao
+Saida int | tempo_analise_ms | 0..65535 | Tempo da analise visual da imagem em milissegundos
+Saida int | orientacao_int | 1=CE, 2=CD, 3=CV | Orientacao da carcaca na imagem
+Saida int | gordura_total_int | 0..100 | Percentual total de gordura da carcaca
+Saida int | gordura_esquerda_int | 0..100 | Percentual de gordura no lado esquerdo do stream
+Saida int | gordura_direita_int | 0..100 | Percentual de gordura no lado direito do stream
+Saida int | roi_1_int | 0..100 | Percentual de gordura da ROI 1
+Saida int | roi_2_int | 0..100 | Percentual de gordura da ROI 2
+Saida int | roi_3_int | 0..100 | Percentual de gordura da ROI 3
+Saida int | roi_4_int | 0..100 | Percentual de gordura da ROI 4
+Saida int | roi_1_esquerda_int | 0..100 | Percentual de gordura da ROI 1 no lado esquerdo do stream
+Saida int | roi_2_esquerda_int | 0..100 | Percentual de gordura da ROI 2 no lado esquerdo do stream
+Saida int | roi_3_esquerda_int | 0..100 | Percentual de gordura da ROI 3 no lado esquerdo do stream
+Saida int | roi_4_esquerda_int | 0..100 | Percentual de gordura da ROI 4 no lado esquerdo do stream
+Saida int | roi_1_direita_int | 0..100 | Percentual de gordura da ROI 1 no lado direito do stream
+Saida int | roi_2_direita_int | 0..100 | Percentual de gordura da ROI 2 no lado direito do stream
+Saida int | roi_3_direita_int | 0..100 | Percentual de gordura da ROI 3 no lado direito do stream
+Saida int | roi_4_direita_int | 0..100 | Percentual de gordura da ROI 4 no lado direito do stream
+
+OBSERVACOES
+
+Convencao das entradas:
+0 = desabilitado
+1 = habilitado
+
+Orientacao:
+1 = CE = Carcaca Esquerda
+2 = CD = Carcaca Direita
+3 = CV = Carcaca Virada
+
+Resumo da arquitetura:
+- CVU envia metricas inteiras
+- CLP recebe essas metricas
+- CLP decide a classe final

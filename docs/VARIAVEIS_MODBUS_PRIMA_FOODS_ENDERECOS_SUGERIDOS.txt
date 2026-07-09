@@ -1,0 +1,57 @@
+VARIAVEIS MODBUS - PRIMA FOODS
+ENDERECOS SUGERIDOS
+
+OBSERVACAO IMPORTANTE
+- Os enderecos abaixo foram escritos no formato usual de documentacao Modbus: 40001, 40002, etc.
+- Dependendo do supervisório, CLP ou biblioteca Modbus, pode ser necessario usar offset zero.
+- Exemplo: 40001 no documento pode virar endereco 0 na implementacao.
+
+ENTRADAS MODBUS
+
+Tipo | Endereco | Variavel | Faixa / Valores | Descricao
+Entrada int | 40001 | habilita_save_img_orig_int | 0 ou 1 | Habilita salvamento da imagem ORIGINAL na CVU
+Entrada int | 40002 | habilita_save_img_audit_int | 0 ou 1 | Habilita salvamento da imagem AUDIT na CVU
+Entrada int | 40003 | habilita_save_log_csv_int | 0 ou 1 | Habilita salvamento do log CSV na CVU
+Entrada int | 40004 | habilita_send_ftp_int | 0 ou 1 | Habilita envio por FTP do que estiver disponivel ou habilitado
+
+SAIDAS MODBUS
+
+Tipo | Endereco | Variavel | Faixa / Valores | Descricao
+Saida int | 40101 | tempo_analise_ms | 0..65535 | Tempo da analise visual da imagem em milissegundos
+Saida int | 40102 | orientacao_int | 1=CE, 2=CD, 3=CV | Orientacao da carcaca na imagem
+Saida int | 40103 | gordura_total_int | 0..100 | Percentual total de gordura da carcaca
+Saida int | 40104 | gordura_esquerda_int | 0..100 | Percentual de gordura no lado esquerdo do stream
+Saida int | 40105 | gordura_direita_int | 0..100 | Percentual de gordura no lado direito do stream
+Saida int | 40106 | roi_1_int | 0..100 | Percentual de gordura da ROI 1
+Saida int | 40107 | roi_2_int | 0..100 | Percentual de gordura da ROI 2
+Saida int | 40108 | roi_3_int | 0..100 | Percentual de gordura da ROI 3
+Saida int | 40109 | roi_4_int | 0..100 | Percentual de gordura da ROI 4
+Saida int | 40110 | roi_1_esquerda_int | 0..100 | Percentual de gordura da ROI 1 no lado esquerdo do stream
+Saida int | 40111 | roi_2_esquerda_int | 0..100 | Percentual de gordura da ROI 2 no lado esquerdo do stream
+Saida int | 40112 | roi_3_esquerda_int | 0..100 | Percentual de gordura da ROI 3 no lado esquerdo do stream
+Saida int | 40113 | roi_4_esquerda_int | 0..100 | Percentual de gordura da ROI 4 no lado esquerdo do stream
+Saida int | 40114 | roi_1_direita_int | 0..100 | Percentual de gordura da ROI 1 no lado direito do stream
+Saida int | 40115 | roi_2_direita_int | 0..100 | Percentual de gordura da ROI 2 no lado direito do stream
+Saida int | 40116 | roi_3_direita_int | 0..100 | Percentual de gordura da ROI 3 no lado direito do stream
+Saida int | 40117 | roi_4_direita_int | 0..100 | Percentual de gordura da ROI 4 no lado direito do stream
+
+OBSERVACOES OPERACIONAIS
+
+Convencao das entradas:
+0 = desabilitado
+1 = habilitado
+
+Orientacao:
+1 = CE = Carcaca Esquerda
+2 = CD = Carcaca Direita
+3 = CV = Carcaca Virada
+
+Resumo da arquitetura:
+- CVU envia metricas inteiras
+- CLP recebe essas metricas
+- CLP decide a classe final
+
+SUGESTAO DE ORGANIZACAO
+- Bloco 40001 a 40004: comandos de entrada
+- Bloco 40101 a 40117: resultados de saida
+- Separacao entre blocos facilita expansao futura sem quebrar o mapa
