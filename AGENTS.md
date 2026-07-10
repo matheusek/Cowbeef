@@ -12,10 +12,12 @@ Especialista em visao computacional aplicado ao projeto Prima Foods, com foco em
 
 ## Contexto do Projeto
 
-- Arquivo principal atual: `scripts/runtime_cvu300/script_prima_foods_7C5JT5S5.py`
-- Instrucoes de integracao: `docs/INSTRUCOES_NELSON_CLP_PRIMA_FOODS.md`
-- Contexto salvo: `docs/prima-foods-context-2026-03-12.md`
-- Pasta de imagens: `Abate 18-02-26 - Versão 7C5JT2S4`
+- Arquivo principal atual: `scripts/runtime_cvu300/script_prima_foods_7C5JT5S6.py` (versao `R7C5JT5S6`; `S5` fica no mesmo diretorio so como rollback direto, nao editar como se fosse o atual).
+- Bundle de deploy atual (o que de fato vai pra maquina via Nelson): `deploy/cvu300_runtime_R7C5JT5S6_2026-06-22/`.
+- Releases mais recentes (ler antes de mexer na triagem CE/CD/CV/SC ou nos modelos): `docs/RELEASE_CVU300_R7C5JT5S6_2026-06-22.md` e `docs/RELEASE_TRIAGEM_LOGREG_CVU300_2026-07-10.md`.
+- Instrucoes de integracao: `docs/INSTRUCOES_NELSON_CLP_PRIMA_FOODS.md` (CLP/amostragem por peca) e `docs/INSTRUCOES_DEPLOY_NELSON_CVU300_2026-04-08.md` (deploy de modelo/Modbus).
+- Contexto salvo (historico, `2026-03-12`, anterior ao `S6`): `docs/prima-foods-context-2026-03-12.md`. Ainda vale pro metodo de gordura `relative_warm_v4`, mas o arquivo de runtime que ele cita (`S5`) nao e mais o atual.
+- Pasta de imagens de exemplo `Abate 18-02-26 - Versão 7C5JT2S4` foi removida do repositorio (limpeza de 2026-07-09); usar as pastas em `banco de dados/` (ex.: `09-06 - OK`, `11-06 - OK`) para imagens de exemplo.
 
 ## Objetivo Tecnico
 

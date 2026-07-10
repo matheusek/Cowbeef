@@ -172,6 +172,7 @@ SPECIALIST_234_MARGIN_MAX = 0.25
 TRIAGEM_FEATURE_RESIZE_DEFAULT = (28, 64)
 TRIAGEM_FEATURE_HIST_BINS_DEFAULT = 12
 TRIAGEM_GUARDS_ENABLED = True
+TRIAGEM_GUARD_ANTI_CV_ENABLED = False  # desativado em 2026-07-10: calibrado pro vies de falso-CV do SGD antigo; com o candidato logreg (feature baseline) converteria CV real em CD.
 TRIAGEM_GUARD_AREA_RESIZE = (80, 160)
 TRIAGEM_GUARD_ANTI_SC_AREA_MIN = 0.32
 TRIAGEM_GUARD_ANTI_CV_AREA_MIN = 0.40
@@ -688,7 +689,7 @@ def aplicar_guardas_triagem(
             final_sigla = max(candidatas, key=lambda sigla: scores.get(sigla, -np.inf))
             debug["motivo"] = "anti_sc_area"
 
-    if final_sigla == "CV" and area > TRIAGEM_GUARD_ANTI_CV_AREA_MIN:
+    if TRIAGEM_GUARD_ANTI_CV_ENABLED and final_sigla == "CV" and area > TRIAGEM_GUARD_ANTI_CV_AREA_MIN:
         score_cv = scores.get("CV", -np.inf)
         score_cd = scores.get("CD", -np.inf)
         score_ce = scores.get("CE", -np.inf)
